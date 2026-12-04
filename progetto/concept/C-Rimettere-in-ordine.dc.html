@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>C · Rimettere in ordine – Homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<style>
+body{margin:0;background:#F5F1EA}
+a{color:#1D1A17}a:hover{color:#E00C20}
+.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
+</style>
+</helmet>
+<div style="font-family:'Familjen Grotesk',system-ui,sans-serif;color:#1D1A17;background:#F5F1EA">
+
+<header style="max-width:1280px;margin:0 auto;padding:28px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap">
+<span style="font-size:24px;font-weight:700;letter-spacing:-0.01em">Studio Carra<span style="color:#E00C20">.</span></span>
+<nav style="display:flex;gap:28px;align-items:center;font-size:17px;font-weight:500;flex-wrap:wrap">
+<a href="#" style="text-decoration:none">Cosa facciamo</a>
+<a href="#" style="text-decoration:none">Crisi d'impresa</a>
+<a href="#" style="text-decoration:none">Lo studio</a>
+<a href="#" style="text-decoration:none">Contatti</a>
+<a href="#" style="text-decoration:none;background:#1D1A17;color:#F5F1EA;padding:13px 22px;border-radius:4px">Parliamone</a>
+</nav>
+</header>
+
+<section style="max-width:1280px;margin:0 auto;padding:40px 48px 24px">
+<p style="margin:0 0 20px;font-size:16px;font-weight:600;color:#6F665B">COMMERCIALISTI A MANTOVA · DAL 1989</p>
+<h1 style="margin:0;font-size:132px;line-height:0.92;font-weight:700;letter-spacing:-0.04em">DAL GROVIGLIO<br><span class="it" style="font-size:96px;letter-spacing:0">alla</span> ROTTA.</h1>
+<svg viewBox="0 0 1184 300" style="width:100%;height:auto;margin-top:24px;display:block" role="img" aria-label="Una linea rossa aggrovigliata che si distende in una linea dritta">
+<path d="M0 170 C 90 170, 120 40, 210 80 S 290 280, 200 240 S 150 70, 300 70 S 430 270, 330 250 S 280 90, 420 110 S 540 280, 470 230 S 520 120, 620 150 S 700 260, 640 230 S 690 160, 760 170" fill="none" stroke="#E00C20" stroke-width="6" stroke-linecap="round" style="{{grovStile}}"></path>
+<path d="M0 170 L 1150 170" fill="none" stroke="#E00C20" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100" style="{{lineaStile}}"></path>
+<line x1="760" y1="170" x2="1150" y2="170" stroke="#E00C20" stroke-width="6" stroke-linecap="round" style="{{codaStile}}"></line>
+<circle cx="1160" cy="170" r="14" fill="#1D1A17"></circle>
+</svg>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:8px">
+<label style="display:flex;align-items:center;gap:16px;font-size:16px;color:#6F665B">Tira il filo (nel sito: lo scroll)
+<input type="range" min="0" max="100" value="{{p}}" onInput="{{onP}}" style="width:260px;accent-color:#E00C20"></label>
+<p style="margin:0;font-size:22px;max-width:620px;line-height:1.4">Contabilità, fisco e consulenza alle imprese. E quando i conti si complicano, <span class="it" style="font-size:26px">un piano per rimetterli in ordine.</span></p>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:72px 48px">
+<p style="margin:0 0 24px;font-size:16px;font-weight:600;color:#6F665B">COSA FACCIAMO</p>
+<sc-for list="{{aree}}" as="a" hint-placeholder-count="5">
+<a href="#" style="display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,420px);gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid #CFC5B6;text-decoration:none">
+<span style="font-size:18px;font-weight:600;color:#E00C20">{{a.n}}</span>
+<span style="font-size:52px;font-weight:600;letter-spacing:-0.02em;line-height:1">{{a.t}}</span>
+<span style="font-size:18px;color:#5A5148;line-height:1.45">{{a.d}}</span>
+</a>
+</sc-for>
+</section>
+
+<section style="background:#1D1A17;color:#F5F1EA">
+<div style="max-width:1280px;margin:0 auto;padding:80px 48px">
+<h2 style="margin:0;font-size:84px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">CRISI D'IMPRESA<br><span class="it" style="font-size:64px;letter-spacing:0;color:#F0C150">prima si parla,</span> POI SI AGISCE.</h2>
+<div style="position:relative;margin-top:64px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px">
+<div style="position:absolute;left:0;right:0;top:9px;height:4px;background:#E00C20"></div>
+<sc-for list="{{fasi}}" as="f" hint-placeholder-count="4">
+<div style="position:relative;display:flex;flex-direction:column;gap:12px">
+<span style="width:22px;height:22px;border-radius:50%;background:#F5F1EA;border:4px solid #E00C20;box-sizing:border-box"></span>
+<span style="font-size:15px;font-weight:600;color:#B9AFA2">{{f.n}}</span>
+<span style="font-size:28px;font-weight:600;line-height:1.1">{{f.t}}</span>
+<span style="font-size:17px;line-height:1.5;color:#D8CFC2">{{f.d}}</span>
+</div>
+</sc-for>
+</div>
+<a href="#" style="display:inline-block;margin-top:48px;color:#F5F1EA;font-size:20px;font-weight:600">Chiedi un primo colloquio riservato →</a>
+</div>
+</section>
+
+<section style="background:#E3D7C3">
+<div style="max-width:1280px;margin:0 auto;padding:72px 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px">
+<div><p style="margin:0;font-size:120px;font-weight:700;letter-spacing:-0.04em;line-height:1">1989</p><p style="margin:8px 0 0;font-size:19px">a Mantova, in Corso Vittorio Emanuele II</p></div>
+<div><p style="margin:0;font-size:120px;font-weight:700;letter-spacing:-0.04em;line-height:1">5</p><p style="margin:8px 0 0;font-size:19px">persone, tra professionisti e collaboratori</p></div>
+<div><p style="margin:0;font-size:120px;font-weight:700;letter-spacing:-0.04em;line-height:1;color:#E00C20">1</p><p style="margin:8px 0 0;font-size:19px">studio che conosce le procedure anche dal lato del Tribunale</p></div>
+</div>
+</section>
+
+<footer style="max-width:1280px;margin:0 auto;padding:72px 48px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px;align-items:end">
+<div style="display:flex;align-items:center;gap:20px">
+<span style="flex:1;height:6px;background:#E00C20;border-radius:3px"></span>
+<span style="width:28px;height:28px;border-radius:50%;background:#1D1A17"></span>
+<span style="font-size:44px;font-weight:700;letter-spacing:-0.02em;line-height:1">Corso V. Emanuele II 83<br><span class="it" style="font-size:36px;font-weight:400">Mantova</span></span>
+</div>
+<div style="font-size:19px;line-height:1.7">0376 326293<br>info@carradotcom.it<br><span style="color:#6F665B;font-size:16px">Parcheggi Garage Centrale e Mondadori a meno di 50 m</span></div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2850}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { p: 25 }; }
+  renderVals() {
+    const p = this.state.p / 100;
+    return {
+      p: this.state.p,
+      onP: (e) => this.setState({ p: Number(e.target.value) }),
+      grovStile: 'opacity:' + (1 - p).toFixed(2),
+      lineaStile: 'stroke-dashoffset:' + (100 - p * 100).toFixed(1),
+      codaStile: 'opacity:' + (1 - p).toFixed(2),
+      aree: [
+        { n:'01', t:'Fisco e contabilità', d:'Contabilità in ogni regime, bilanci, dichiarazioni e pratiche presso gli uffici.' },
+        { n:'02', t:'Crisi d’impresa', d:'Composizione della crisi, piani di risanamento, accordi, sovraindebitamento.' },
+        { n:'03', t:'Consulenza aziendale', d:'Business plan, budget, controllo di gestione, statuti e operazioni straordinarie.' },
+        { n:'04', t:'Banche e finanza', d:'Condizioni bancarie, finanziamenti, mutui, leasing e leaseback.' },
+        { n:'05', t:'Perizie e consulenze', d:'Valutazioni patrimoniali, contenzioso tributario e bancario.' }
+      ],
+      fasi: [
+        { n:'01', t:'I primi segnali', d:'Leggere i numeri in tempo, prima che diventino un problema.' },
+        { n:'02', t:'La trattativa', d:'Composizione negoziata e dialogo con banche e creditori.' },
+        { n:'03', t:'Il piano', d:'Piani di risanamento e accordi di ristrutturazione.' },
+        { n:'04', t:'La procedura', d:'Se serve, assistenza nelle procedure davanti al Tribunale.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

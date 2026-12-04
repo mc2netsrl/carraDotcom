@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>A · Partita doppia – Homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#F2ECE1}
+a{color:#2A2420}a:hover{color:#B8202B}
+.mono{font-family:'IBM Plex Mono',monospace}
+.riga{background-image:repeating-linear-gradient(to bottom,transparent 0 47px,#D6C9B4 47px 48px)}
+</style>
+</helmet>
+<div style="font-family:'Newsreader',Georgia,serif;color:#2A2420;background:#F2ECE1;min-height:100vh">
+
+<header style="max-width:1280px;margin:0 auto;padding:28px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-bottom:1px solid #2A2420">
+<div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap">
+<span style="font-size:30px;font-weight:500;letter-spacing:-0.01em">Studio Carra</span>
+<span class="mono" style="font-size:13px;color:#6E5440">Dottore commercialista · Mantova</span>
+</div>
+<nav style="display:flex;gap:28px;align-items:center;font-size:18px;flex-wrap:wrap">
+<a href="#studio" style="text-decoration:none">Lo studio</a>
+<a href="#servizi" style="text-decoration:none">Servizi</a>
+<a href="#persone" style="text-decoration:none">Persone</a>
+<a href="#contatti" style="text-decoration:none">Contatti</a>
+<a href="#contatti" style="text-decoration:none;background:#B8202B;color:#F2ECE1;padding:12px 20px;font-size:16px">Parliamone</a>
+</nav>
+</header>
+
+<section style="max-width:1280px;margin:0 auto;padding:56px 48px 40px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px">
+<h1 style="margin:0;font-size:76px;line-height:1;font-weight:400;letter-spacing:-0.02em;max-width:900px">Ogni conto ha due colonne. <em style="color:#B8202B">Noi teniamo in ordine entrambe.</em></h1>
+<span class="mono" style="font-size:14px;color:#6E5440">Registro n. 1 — dal 1989</span>
+</div>
+
+<div class="riga" style="border-top:2px solid #2A2420;border-bottom:4px double #B8202B;display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr);background-color:#F7F2E9">
+<div class="mono" style="font-size:13px;color:#6E5440;padding:12px 8px;border-right:1px solid #B8202B">N.</div>
+<div class="mono" style="font-size:13px;color:#6E5440;padding:12px 24px;border-right:2px solid #B8202B">DARE — ciò che ci porti</div>
+<div class="mono" style="font-size:13px;color:#6E5440;padding:12px 24px">AVERE — ciò che ti restituiamo</div>
+
+<div style="border-right:1px solid #B8202B"></div>
+<div style="border-right:2px solid #B8202B;padding:12px 24px 24px;display:flex;flex-direction:column;gap:4px">
+<sc-for list="{{voci}}" as="v" hint-placeholder-count="4">
+<button onClick="{{v.pick}}" style="{{v.stile}}">
+<span class="mono" style="font-size:13px;color:#8C6B4E;width:28px">{{v.n}}</span>
+<span>{{v.dare}}</span>
+</button>
+</sc-for>
+</div>
+<div style="padding:28px 32px 32px;display:flex;flex-direction:column;gap:18px">
+<p class="mono" style="margin:0;font-size:13px;color:#B8202B">{{attiva.n}} · {{attiva.area}}</p>
+<p style="margin:0;font-size:38px;line-height:1.15">{{attiva.avere}}</p>
+<p style="margin:0;font-size:19px;line-height:1.5;color:#4A3F36">{{attiva.dett}}</p>
+<a href="#servizi" style="font-size:18px;color:#B8202B">Vai alla voce →</a>
+</div>
+</div>
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px">
+<span class="mono" style="font-size:14px">SALDO</span>
+<span style="font-size:22px"><em>Studio Carra, Corso Vittorio Emanuele II 83, Mantova</em> — dal 1989</span>
+</div>
+</section>
+
+<section id="studio" style="max-width:1280px;margin:0 auto;padding:64px 48px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;border-top:1px solid #C9B9A1">
+<div>
+<p class="mono" style="margin:0 0 8px;font-size:13px;color:#6E5440">Foglio 02 · Lo studio</p>
+<p style="margin:0;font-size:200px;line-height:0.85;color:#B8202B;font-variant-numeric:oldstyle-nums">1989</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:20px;padding-top:24px">
+<h2 style="margin:0;font-size:44px;font-weight:400;line-height:1.1">Trentasette anni di conti tenuti con la stessa cura.</h2>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#4A3F36">Lo Studio Carra lavora a Mantova dal 1989. Alla consulenza amministrativa e tributaria – contabilità, bilanci, dichiarazioni – affianca una competenza specifica nelle procedure di crisi d'impresa.</p>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#4A3F36">Il titolare, Luca Carra, è dottore commercialista, revisore legale, consulente tecnico del giudice e curatore e commissario presso il Tribunale di Mantova.</p>
+</div>
+</section>
+
+<section id="servizi" style="max-width:1280px;margin:0 auto;padding:24px 48px 72px">
+<p class="mono" style="margin:0 0 16px;font-size:13px;color:#6E5440">Foglio 03 · Indice dei servizi</p>
+<sc-for list="{{indice}}" as="s" hint-placeholder-count="5">
+<a href="#servizi" style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid #C9B9A1;text-decoration:none">
+<span class="mono" style="font-size:15px;color:#B8202B;width:40px">{{s.n}}</span>
+<span style="font-size:34px">{{s.t}}</span>
+<span style="flex:1;border-bottom:2px dotted #B9A78E;transform:translateY(-8px)"></span>
+<span style="font-size:17px;color:#6E5440;max-width:420px;text-align:right">{{s.d}}</span>
+</a>
+</sc-for>
+</section>
+
+<section style="background:#B8202B;color:#F2ECE1">
+<div style="max-width:1280px;margin:0 auto;padding:72px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px">
+<div>
+<p class="mono" style="margin:0 0 16px;font-size:13px">Capitolo a parte · Crisi d'impresa</p>
+<h2 style="margin:0;font-size:56px;font-weight:400;line-height:1.05">Quando i conti non tornano, <em>prima si parla, poi si agisce.</em></h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px;font-size:20px;line-height:1.55">
+<p style="margin:0">Composizione negoziata, piani di risanamento, accordi di ristrutturazione, sovraindebitamento: accompagniamo l'impresa dentro e fuori dal tribunale.</p>
+<p style="margin:0">L'esperienza come curatore e commissario giudiziale ci fa conoscere la procedura dall'altra parte del tavolo.</p>
+<a href="#contatti" style="color:#F2ECE1;font-size:20px">Chiedi un primo colloquio riservato →</a>
+</div>
+</div>
+</section>
+
+<section id="persone" style="max-width:1280px;margin:0 auto;padding:72px 48px">
+<p class="mono" style="margin:0 0 24px;font-size:13px;color:#6E5440">Foglio 04 · Le persone</p>
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px">
+<sc-for list="{{persone}}" as="p" hint-placeholder-count="5">
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+<div class="mono" style="aspect-ratio:3/4;background:#E4DACA;border:1px solid #C9B9A1;display:flex;align-items:center;justify-content:center;font-size:12px;color:#6E5440;text-align:center;padding:8px">Foto da scattare</div>
+<figcaption style="font-size:19px;line-height:1.3">{{p.nome}}<br><em style="font-size:16px;color:#6E5440">{{p.ruolo}}</em></figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+
+<footer id="contatti" style="background:#2A2420;color:#F2ECE1">
+<div style="max-width:1280px;margin:0 auto;padding:56px 48px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:48px">
+<div>
+<p class="mono" style="margin:0 0 12px;font-size:13px;color:#C9993F">Ultima riga</p>
+<p style="margin:0;font-size:40px;line-height:1.1">Corso Vittorio Emanuele II 83, scala A, 1° piano — 46100 Mantova</p>
+</div>
+<div style="font-size:19px;line-height:1.7">0376 326293<br>info@carradotcom.it</div>
+<div style="font-size:16px;line-height:1.7;color:#D8CCB8">A 300 m dal Teatro Sociale.<br>Parcheggi Garage Centrale e Mondadori a meno di 50 m.</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2850}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sel: 0 }; }
+  renderVals() {
+    const voci = [
+      { n:'01', area:'Fisco e contabilità', dare:'La contabilità di ogni giorno', avere:'Registri, bilanci e dichiarazioni in ordine, a ogni scadenza.', dett:'Tenuta della contabilità in ogni regime, bilanci d’esercizio e infrannuali, dichiarazioni, F24, pratiche presso gli uffici.' },
+      { n:'02', area:'Crisi d’impresa', dare:'Un’impresa in difficoltà', avere:'Un piano per uscirne, dentro o fuori dal tribunale.', dett:'Composizione della crisi, piani di risanamento, accordi di ristrutturazione, sovraindebitamento.' },
+      { n:'03', area:'Consulenza aziendale', dare:'Un progetto da far crescere', avere:'Numeri chiari prima di decidere.', dett:'Business plan, budget e controllo di gestione, valutazione degli investimenti, anche per le startup.' },
+      { n:'04', area:'Banche e finanza', dare:'Un rapporto con la banca da rivedere', avere:'Condizioni verificate e operazioni seguite da vicino.', dett:'Analisi delle condizioni applicate, finanziamenti, mutui, leasing e leaseback.' }
+    ];
+    const sel = this.state.sel;
+    return {
+      voci: voci.map((v, i) => ({ ...v,
+        pick: () => this.setState({ sel: i }),
+        stile: 'all:unset;cursor:pointer;display:flex;align-items:baseline;gap:12px;min-height:48px;padding:6px 0;font-family:Newsreader,Georgia,serif;font-size:30px;line-height:1.2;' + (i === sel ? 'color:#2A2420;text-decoration:underline;text-decoration-color:#B8202B;text-decoration-thickness:3px;text-underline-offset:8px' : 'color:#8C6B4E')
+      })),
+      attiva: voci[sel],
+      indice: [
+        { n:'01', t:'Fisco e contabilità', d:'Contabilità, bilanci, dichiarazioni, pratiche' },
+        { n:'02', t:'Crisi d’impresa e risanamento', d:'Piani, accordi, procedure, sovraindebitamento' },
+        { n:'03', t:'Consulenza aziendale e societaria', d:'Business plan, budget, statuti, operazioni straordinarie' },
+        { n:'04', t:'Banche e finanza', d:'Condizioni bancarie, finanziamenti, leasing' },
+        { n:'05', t:'Perizie e consulenze tecniche', d:'Valutazioni, contenzioso tributario e bancario' }
+      ],
+      persone: [
+        { nome:'Dott. Luca Carra', ruolo:'Titolare, dottore commercialista' },
+        { nome:'Rag. Simonetta Brugnara', ruolo:'Contabile amministrativa' },
+        { nome:'Rag. Claudia Roncaia', ruolo:'Contabile amministrativa' },
+        { nome:'Ing. Renzo G. Bonizzi', ruolo:'Consulenza informatica' },
+        { nome:'Dott.ssa Arianna Carra', ruolo:'Segreteria e comunicazione' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
