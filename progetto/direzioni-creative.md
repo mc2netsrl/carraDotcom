@@ -70,3 +70,25 @@ Non ripresi dal progetto Zaffanella: pista/linea di partenza, ritagli di giornal
 
 ## Raccomandazione
 **A · Partita doppia**: è l'idea più propria della professione, nasce dal lavoro di tutti i giorni dello studio (non da un'immagine presa in prestito), rispetta tutte le preferenze approvate e regge bene sia la contabilità ordinaria sia il capitolo «crisi d'impresa». C resta l'alternativa se si vuole puntare tutto sulla specializzazione; da C si può comunque riprendere la linea rossa come dettaglio del capitolo crisi.
+
+---
+
+## Scelta del 04/12/2026 → Proposta A+C · «Il registro» (rev. 1)
+Indicazioni di Claudio: sviluppare **A** fondendola con **C** (piacciono i caratteri di C); classe, eleganza e modernità ma **molto credibile**; **niente fondo carta/crema**; **logo attuale** dello studio; **testi superati da correggere**; niente foto reali per ora.
+
+- **Idea:** la struttura del registro dare/avere di A, scritta con la tipografia di C. La **doppia riga rossa** (quella con cui in contabilità si chiudono i conti) diventa il segno di tutto il sito: separa le colonne del registro, chiude le sezioni e, nel capitolo crisi d'impresa, diventa la linea delle fasi.
+- **Font:** Familjen Grotesk (titoli in maiuscolo, testi) + Instrument Serif corsivo (parole di collegamento) + IBM Plex Mono solo per numerazioni ed etichette.
+- **Colori:** fondo bianco #FFFFFF (variante «pietra chiara» #F3F2EF e «nebbia» #EEEFF0 selezionabili sulla tela) · sezioni alternate #F3F2EF · antracite #1B1B1D · rosso del logo #E30112 per righe e segni · rosso testi #C10E1A.
+- **Logo:** file attuale `asset/logo-studio-carra.png` (465×81, fondo trasparente) + versione bianca `asset/logo-studio-carra-bianco.png` per i fondi scuri.
+- **Senza foto:** le persone sono presentate come righe di registro (nome, ruolo, email); i ritratti si aggiungono quando ci saranno.
+- **Tela:** https://claude.ai/artifact/REFcJSVpnvHRvpTr34jVvv (riquadro «A+C · Il registro»).
+
+### Testi aggiornati rispetto al sito attuale (da far confermare al cliente)
+| Sito attuale | Nuova proposta |
+|---|---|
+| composizione della crisi da sovraindebitamento ex L. 3/2012 | procedure di sovraindebitamento del Codice della crisi d'impresa e dell'insolvenza (D.Lgs. 14/2019): ristrutturazione dei debiti del consumatore, concordato minore, liquidazione controllata |
+| concordati fallimentari | eliminato (il Codice della crisi ha sostituito la legge fallimentare; si parla di liquidazione giudiziale) |
+| piani attestati, concordati preventivi, accordi di ristrutturazione | invariati + composizione negoziata della crisi |
+| rappresentanza e patrocinio avanti le Commissioni Tributarie | assistenza davanti alle Corti di giustizia tributaria (L. 130/2022, dal 16/09/2022) |
+| Agenzia del territorio, Conservatoria RR II | Agenzia delle Entrate – servizi catastali e di pubblicità immobiliare (incorporazione dal 01/12/2012) |
+| Revisore contabile | Revisore legale (da confermare con il cliente) |
