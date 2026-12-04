@@ -1,0 +1,122 @@
+name: Pubblica sullo spazio di prova
+
+# Avvio solo a mano: Actions → «Pubblica sullo spazio di prova» → Run workflow.
+# Carica la cartella sito/ sullo spazio SiteGround via SSH + rsync.
+#
+# Secret richieste (Settings → Secrets and variables → Actions):
+#   SG_HOST            host SSH di SiteGround (es. ssh.miodominio.it)
+#   SG_PORT            porta SSH (SiteGround di solito 18765)
+#   SG_USER            utente SSH
+#   SG_SSH_KEY         chiave privata SSH (testo completo, intestazioni comprese)
+#   SG_PATH            cartella di destinazione sul server, relativa alla home
+#                      (es. www/new.carradotcom.it/public_html)
+# Facoltativa:
+#   SG_SSH_PASSPHRASE  passphrase della chiave, se la chiave ne ha una
+
+on:
+  workflow_dispatch:
+    inputs:
+      modalita:
+        description: "controllo = mostra cosa cambierebbe senza toccare il server · pubblica = carica davvero"
+        type: choice
+        options: [controllo, pubblica]
+        default: controllo
+      indirizzo:
+        description: "Indirizzo dello spazio di prova da verificare dopo la pubblicazione (facoltativo, es. https://new.carradotcom.it)"
+        type: string
+        required: false
+
+concurrency:
+  group: pubblica-spazio-prova
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Scarica la repository
+        uses: actions/checkout@v4
+
+      - name: Controlla le secret
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_SSH_KEY: ${{ secrets.SG_SSH_KEY }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          mancano=""
+          for n in SG_HOST SG_PORT SG_USER SG_SSH_KEY SG_PATH; do
+            if [ -z "${!n}" ]; then mancano="$mancano $n"; fi
+          done
+          if [ -n "$mancano" ]; then
+            echo "::error::Secret mancanti:$mancano. Aggiungile in Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          case "$SG_PATH" in
+            ""|"/"|"."|"~"|*..*) echo "::error::SG_PATH non valido: indica la cartella del sito, es. www/new.carradotcom.it/public_html"; exit 1 ;;
+          esac
+          echo "Secret presenti. Destinazione: $SG_PATH"
+
+      - name: Prepara la copia da pubblicare (con noindex)
+        run: |
+          rm -rf _pubblica && cp -R sito _pubblica
+          rm -f _pubblica/README.md
+          # Spazio di prova: niente indicizzazione sui motori di ricerca
+          find _pubblica -name '*.html' -print0 | xargs -0 sed -i 's#<meta charset="utf-8">#<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">#'
+          printf 'User-agent: *\nDisallow: /\n' > _pubblica/robots.txt
+          echo "File da pubblicare:" && (cd _pubblica && find . -type f | sort)
+
+      - name: Prepara la chiave SSH
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_SSH_KEY: ${{ secrets.SG_SSH_KEY }}
+          SG_SSH_PASSPHRASE: ${{ secrets.SG_SSH_PASSPHRASE }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SG_SSH_KEY" > ~/.ssh/sg_key && chmod 600 ~/.ssh/sg_key
+          if [ -n "$SG_SSH_PASSPHRASE" ]; then
+            ssh-keygen -p -P "$SG_SSH_PASSPHRASE" -N "" -f ~/.ssh/sg_key > /dev/null
+          fi
+          ssh-keyscan -p "$SG_PORT" -H "$SG_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          if [ ! -s ~/.ssh/known_hosts ]; then echo "::error::Impossibile raggiungere $SG_HOST sulla porta $SG_PORT"; exit 1; fi
+
+      - name: Sincronizza con rsync (${{ inputs.modalita }})
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+          MODALITA: ${{ inputs.modalita }}
+        run: |
+          prova=""
+          if [ "$MODALITA" != "pubblica" ]; then
+            prova="--dry-run"
+            echo "Modalità CONTROLLO: nessun file viene caricato o cancellato sul server."
+          fi
+          rsync -rlvz --delete --itemize-changes --human-readable $prova \
+            --exclude '.htaccess' --exclude '.well-known/' --exclude 'cgi-bin/' \
+            --chmod=D755,F644 \
+            -e "ssh -i ~/.ssh/sg_key -p $SG_PORT -o StrictHostKeyChecking=yes -o BatchMode=yes" \
+            _pubblica/ "$SG_USER@$SG_HOST:$SG_PATH/"
+
+      - name: Verifica lo spazio di prova
+        if: ${{ inputs.modalita == 'pubblica' && inputs.indirizzo != '' }}
+        env:
+          INDIRIZZO: ${{ inputs.indirizzo }}
+        run: |
+          sleep 5
+          codice=$(curl -s -o pagina.html -w '%{http_code}' -L "$INDIRIZZO")
+          echo "Risposta di $INDIRIZZO: $codice"
+          if [ "$codice" != "200" ]; then echo "::error::Lo spazio di prova risponde $codice"; exit 1; fi
+          if ! grep -q 'Numeri' pagina.html; then echo "::error::La pagina risponde ma non sembra la nuova homepage"; exit 1; fi
+          echo "La nuova homepage è online."
+
+      - name: Rimuovi la chiave
+        if: always()
+        run: rm -f ~/.ssh/sg_key

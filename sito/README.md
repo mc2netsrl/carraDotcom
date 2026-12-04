@@ -38,3 +38,12 @@ Poi aprire http://127.0.0.1:8000. Con `php -S` funziona anche `invia.php` (l'ema
 - **Pagine collegate:** privacy, cookie, note legali, area documenti, pagine dei servizi (passo 8).
 - **Testi normativi aggiornati:** da far confermare al cliente (vedi `../progetto/direzioni-creative.md`).
 - **Logo:** è il file del sito attuale (PNG 465×81); serve una versione vettoriale. L'emblema va verificato (sembra quello dell'Ordine).
+
+## Pubblicazione sullo spazio di prova (GitHub Actions)
+Azione **«Pubblica sullo spazio di prova»** (`.github/workflows/pubblica-spazio-prova.yml`), avvio solo a mano da Actions → Run workflow:
+- `controllo` (predefinita): rsync in prova, mostra cosa verrebbe caricato o cancellato, non tocca il server.
+- `pubblica`: carica `sito/` via SSH + rsync; se si indica l'indirizzo dello spazio di prova, verifica che risponda 200 con la nuova homepage.
+
+Nella copia pubblicata vengono aggiunti `<meta name="robots" content="noindex, nofollow">` e un `robots.txt` che blocca tutto; il README non viene caricato. rsync usa `--delete` ma non tocca `.htaccess`, `.well-known/` e `cgi-bin/` sul server.
+
+Secret: `SG_HOST`, `SG_PORT`, `SG_USER`, `SG_SSH_KEY`, `SG_PATH` (obbligatorie), `SG_SSH_PASSPHRASE` (facoltativa). Se ne manca una, l'azione si ferma e dice quale.
