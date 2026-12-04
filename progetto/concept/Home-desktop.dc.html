@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Homepage desktop – Studio Carra</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B1B1D}a:hover{color:#C10E1A}
+.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+.mono{font-family:'IBM Plex Mono',monospace}
+input,textarea{font:inherit}
+</style>
+</helmet>
+<div style="font-family:'Familjen Grotesk',system-ui,sans-serif;color:#1B1B1D;background:{{fondo}}">
+
+<section onMouseMove="{{muovi}}" style="position:relative;overflow:hidden;background:#141415;color:#FFFFFF;height:900px;cursor:crosshair">
+<div aria-hidden="true" style="position:absolute;inset:0">
+<sc-for list="{{caos}}" as="c" hint-placeholder-count="40">
+<span class="mono" style="{{c.s}}">{{c.v}}</span>
+</sc-for>
+</div>
+<div aria-hidden="true" style="{{lente}}">
+<div style="max-width:1280px;margin:0 auto;padding:118px 48px 0">
+<sc-for list="{{righe}}" as="r" hint-placeholder-count="16">
+<div class="mono" style="{{r.s}}"><span>{{r.n}}</span><span style="text-align:right">{{r.a}}</span><span style="text-align:right">{{r.b}}</span><span style="text-align:right">{{r.c}}</span></div>
+</sc-for>
+</div>
+</div>
+<div aria-hidden="true" style="{{anello}}"></div>
+
+<header style="position:relative;max-width:1280px;margin:0 auto;padding:26px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px">
+<img src="/_blob/e0aaf978e12e8cc7e17bdc6c07e60b8c" alt="Studio Carra – Dottore Commercialista" style="height:46px;width:auto;display:block">
+<nav style="display:flex;gap:30px;align-items:center;font-size:17px;font-weight:500">
+<a href="#studio" style="text-decoration:none;color:#FFFFFF">Lo studio</a>
+<a href="#servizi" style="text-decoration:none;color:#FFFFFF">Servizi</a>
+<a href="#crisi" style="text-decoration:none;color:#FFFFFF">Crisi d'impresa</a>
+<a href="#persone" style="text-decoration:none;color:#FFFFFF">Persone</a>
+<a href="#contatti" style="text-decoration:none;background:#E30112;color:#FFFFFF;padding:13px 22px">Fissa un appuntamento</a>
+</nav>
+</header>
+
+<div style="position:relative;max-width:1280px;margin:0 auto;padding:64px 48px 0;pointer-events:none">
+<p class="mono" style="margin:0 0 26px;font-size:14px;color:#B9B6B0">COMMERCIALISTI A MANTOVA · DAL 1989</p>
+<h1 style="margin:0;font-size:150px;line-height:0.88;font-weight:700;letter-spacing:-0.045em">NUMERI<br>IN ORDINE.<br><span class="it" style="font-size:124px;color:#F2B8BC">decisioni</span> CHIARE.</h1>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0">
+<div style="max-width:1280px;margin:0 auto;padding:0 48px 36px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:end">
+<p style="margin:0;font-size:21px;line-height:1.5;color:#E4E2DD;max-width:560px">Contabilità, fisco e consulenza alle imprese. E quando i conti si complicano, un piano per rimetterli in ordine: anche nella crisi d'impresa, dentro e fuori dal tribunale.</p>
+<div style="display:flex;gap:16px;justify-content:flex-end;flex-wrap:wrap">
+<a href="#contatti" style="background:#FFFFFF;color:#141415;text-decoration:none;padding:16px 26px;font-size:17px;font-weight:600">Fissa un appuntamento</a>
+<a href="#servizi" style="border:1.5px solid #FFFFFF;color:#FFFFFF;text-decoration:none;padding:15px 24px;font-size:17px;font-weight:600">I servizi</a>
+</div>
+</div>
+<div style="border-top:5px double #E30112">
+<div class="mono" style="max-width:1280px;margin:0 auto;padding:14px 48px 18px;display:flex;justify-content:space-between;font-size:13px;color:#B9B6B0"><span>SALDO</span><span>Muovi il cursore: mettiamo in ordine i conti</span></div>
+</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:88px 48px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px">
+<h2 style="margin:0;font-size:72px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">DARE <span class="it" style="font-size:60px">e</span> AVERE</h2>
+<p style="margin:0;font-size:18px;max-width:420px;line-height:1.5;color:#3C3A37">Scegli cosa porti allo studio: ecco cosa ti restituiamo.</p>
+</div>
+<div style="background:#FFFFFF;border:1px solid #D9D7D2;box-shadow:0 30px 60px -40px rgba(27,27,29,0.35)">
+<div style="display:grid;grid-template-columns:64px minmax(0,5fr) 6px minmax(0,6fr);border-bottom:1px solid #1B1B1D">
+<span class="mono" style="padding:14px 16px;font-size:13px;color:#5E5C58">N.</span>
+<span class="mono" style="padding:14px 24px;font-size:13px;color:#5E5C58">DARE · ciò che ci porta l'impresa</span>
+<span style="border-left:2px solid #E30112;border-right:2px solid #E30112;margin:0 1px"></span>
+<span class="mono" style="padding:14px 28px;font-size:13px;color:#5E5C58">AVERE · ciò che restituiamo</span>
+</div>
+<div style="display:grid;grid-template-columns:64px minmax(0,5fr) 6px minmax(0,6fr)">
+<div></div>
+<div style="padding:14px 24px 20px;display:flex;flex-direction:column">
+<sc-for list="{{voci}}" as="v" hint-placeholder-count="4">
+<button onClick="{{v.pick}}" style="{{v.stile}}"><span class="mono" style="font-size:13px;color:#C10E1A;width:30px;flex:none">{{v.n}}</span><span>{{v.dare}}</span></button>
+</sc-for>
+</div>
+<span style="border-left:2px solid #E30112;border-right:2px solid #E30112;margin:0 1px"></span>
+<div style="padding:28px 32px;display:flex;flex-direction:column;gap:16px;background:#FAFAF8">
+<p class="mono" style="margin:0;font-size:13px;color:#C10E1A">{{attiva.n}} · {{attiva.area}}</p>
+<p style="margin:0;font-size:36px;line-height:1.12;font-weight:600;letter-spacing:-0.015em">{{attiva.avere}}</p>
+<p style="margin:0;font-size:18px;line-height:1.55;color:#3C3A37">{{attiva.dett}}</p>
+</div>
+</div>
+<div style="border-top:5px double #E30112;padding:14px 24px 16px 80px" class="mono"><span style="font-size:13px;color:#5E5C58">SALDO · Studio Carra, Mantova</span></div>
+</div>
+</section>
+
+<section id="studio" style="background:{{fondoAlt}}">
+<div style="max-width:1280px;margin:0 auto;padding:88px 48px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px">
+<div>
+<p class="mono" style="margin:0;font-size:13px;color:#5E5C58">LO STUDIO</p>
+<p style="margin:6px 0 0;font-size:190px;line-height:0.85;font-weight:700;letter-spacing:-0.05em">1989<span style="color:#E30112">.</span></p>
+<p style="margin:18px 0 0;font-size:30px;line-height:1.2;font-weight:600;letter-spacing:-0.01em">Da allora, <span class="it" style="font-size:34px">a Mantova,</span> accanto alle imprese.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:20px;line-height:1.6;color:#3C3A37">Alla consulenza amministrativa e tributaria – contabilità, bilanci, dichiarazioni – lo studio affianca una competenza specifica nella crisi d'impresa e nelle procedure concorsuali. Professionalità e aggiornamento continuo, disponibilità costante, attenzione a soluzioni concrete.</p>
+<div style="border-top:1px solid #1B1B1D;margin-top:8px">
+<sc-for list="{{titoli}}" as="t" hint-placeholder-count="5">
+<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:13px 0;border-bottom:1px solid #CFCCC6;font-size:18px"><span>{{t.a}}</span><span class="mono" style="font-size:14px;color:#5E5C58;text-align:right">{{t.b}}</span></div>
+</sc-for>
+</div>
+<p class="mono" style="margin:0;font-size:13px;color:#5E5C58">Dott. Luca Carra, titolare</p>
+</div>
+</div>
+</section>
+
+<section id="servizi" style="max-width:1280px;margin:0 auto;padding:88px 48px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px">
+<h2 style="margin:0;font-size:72px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">INDICE <span class="it" style="font-size:60px">dei</span> SERVIZI</h2>
+<p style="margin:0;font-size:18px;max-width:420px;line-height:1.5;color:#3C3A37">Cinque aree, ognuna con la sua pagina: dallo studio di tutti i giorni ai momenti in cui serve uno specialista.</p>
+</div>
+<sc-for list="{{indice}}" as="s" hint-placeholder-count="5">
+<a href="#servizi" style="display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,440px) 32px;gap:24px;align-items:baseline;padding:24px 0;border-top:1px solid #1B1B1D;text-decoration:none">
+<span class="mono" style="font-size:15px;color:#C10E1A">{{s.n}}</span>
+<span style="font-size:44px;font-weight:600;letter-spacing:-0.02em;line-height:1.02">{{s.t}}</span>
+<span style="font-size:17px;line-height:1.5;color:#3C3A37">{{s.d}}</span>
+<span style="font-size:24px;color:#C10E1A">→</span>
+</a>
+</sc-for>
+<div style="border-top:5px double #E30112"></div>
+</section>
+
+<section id="crisi" style="background:#141415;color:#F4F3F0">
+<div style="max-width:1280px;margin:0 auto;padding:96px 48px">
+<div style="display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end">
+<h2 style="margin:0;font-size:84px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">CRISI D'IMPRESA<br><span class="it" style="font-size:66px;color:#F2B8BC">prima si parla,</span> POI SI AGISCE.</h2>
+<p style="margin:0;font-size:19px;line-height:1.55;color:#D6D3CD">Assistenza negli strumenti previsti dal Codice della crisi d'impresa e dell'insolvenza (D.Lgs. 14/2019), dentro e fuori dal tribunale. Con l'esperienza di chi svolge incarichi di curatore e commissario giudiziale presso il Tribunale di Mantova.</p>
+</div>
+<div style="position:relative;margin-top:72px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px">
+<div style="position:absolute;left:0;right:0;top:10px;height:3px;background:#E30112"></div>
+<sc-for list="{{fasi}}" as="f" hint-placeholder-count="4">
+<div style="position:relative;display:flex;flex-direction:column;gap:12px">
+<span style="width:23px;height:23px;border-radius:50%;background:#141415;border:3px solid #E30112;box-sizing:border-box"></span>
+<span class="mono" style="font-size:13px;color:#A9A59E">{{f.n}}</span>
+<span style="font-size:27px;font-weight:600;line-height:1.1">{{f.t}}</span>
+<span style="font-size:16px;line-height:1.55;color:#D6D3CD">{{f.d}}</span>
+</div>
+</sc-for>
+</div>
+<a href="#contatti" style="display:inline-block;margin-top:52px;color:#FFFFFF;font-size:19px;font-weight:600;border-bottom:2px solid #E30112;padding-bottom:4px;text-decoration:none">Chiedi un primo colloquio riservato →</a>
+</div>
+</section>
+
+<section id="persone" style="max-width:1280px;margin:0 auto;padding:88px 48px">
+<h2 style="margin:0 0 28px;font-size:72px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">LE PERSONE <span class="it" style="font-size:60px">dello studio</span></h2>
+<sc-for list="{{persone}}" as="p" hint-placeholder-count="5">
+<div style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:24px;align-items:baseline;padding:20px 0;border-top:1px solid #1B1B1D">
+<span style="font-size:30px;font-weight:600;letter-spacing:-0.01em">{{p.nome}}</span>
+<span style="font-size:18px;color:#3C3A37">{{p.ruolo}}</span>
+<span class="mono" style="font-size:14px;color:#5E5C58;text-align:right">{{p.mail}}</span>
+</div>
+</sc-for>
+<div style="border-top:5px double #E30112"></div>
+</section>
+
+<section id="contatti" style="background:{{fondoAlt}}">
+<div style="max-width:1280px;margin:0 auto;padding:88px 48px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:64px">
+<div style="display:flex;flex-direction:column;gap:28px">
+<p class="mono" style="margin:0;font-size:13px;color:#5E5C58">CONTATTI</p>
+<p style="margin:0;font-size:52px;line-height:1;font-weight:700;letter-spacing:-0.03em">CORSO VITTORIO EMANUELE II, 83<br><span class="it" style="font-size:44px">scala A, 1° piano –</span> MANTOVA</p>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;font-size:17px;line-height:1.65">
+<div>Tel. 0376 326293<br>info@carradotcom.it<br><span style="font-size:14px;color:#5E5C58">PEC luca.carra.cndc@odcecmn.legalmail.it</span></div>
+<div style="color:#3C3A37">A 300 m dal Teatro Sociale. Parcheggi Garage Centrale e Mondadori a meno di 50 m.</div>
+</div>
+<div style="height:240px;border:1px solid #CFCCC6;display:flex;align-items:center;justify-content:center;font-size:15px;color:#5E5C58;text-align:center;padding:16px">Mappa del centro con studio e parcheggi (caricata solo dopo il consenso ai cookie)</div>
+</div>
+<form style="background:#FFFFFF;border:1px solid #D9D7D2;padding:36px;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:32px;font-weight:700;letter-spacing:-0.02em">SCRIVICI <span class="it" style="font-size:30px">due righe</span></p>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;color:#3C3A37">Nome e cognome *<input type="text" style="border:0;border-bottom:1.5px solid #1B1B1D;padding:10px 0;font-size:18px;background:transparent"></label>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px">
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;color:#3C3A37">Email *<input type="email" style="border:0;border-bottom:1.5px solid #1B1B1D;padding:10px 0;font-size:18px;background:transparent"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;color:#3C3A37">Telefono<input type="tel" style="border:0;border-bottom:1.5px solid #1B1B1D;padding:10px 0;font-size:18px;background:transparent"></label>
+</div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px;color:#3C3A37">Messaggio *<textarea rows="4" style="border:0;border-bottom:1.5px solid #1B1B1D;padding:10px 0;font-size:18px;background:transparent;resize:vertical"></textarea></label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#3C3A37;line-height:1.5"><input type="checkbox" style="width:20px;height:20px;margin:0;accent-color:#C10E1A">Ho letto l'informativa privacy e acconsento al trattamento dei dati per ricevere una risposta.</label>
+<button type="button" style="align-self:flex-start;background:#C10E1A;color:#FFFFFF;border:0;padding:16px 28px;font-size:17px;font-weight:600;cursor:pointer;font-family:inherit">Invia il messaggio</button>
+</form>
+</div>
+</section>
+
+<footer style="background:#141415;color:#D6D3CD">
+<div style="border-top:5px double #E30112"></div>
+<div style="max-width:1280px;margin:0 auto;padding:40px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:14px">
+<img src="/_blob/e0aaf978e12e8cc7e17bdc6c07e60b8c" alt="Studio Carra" style="height:34px;width:auto">
+<span>Studio Carra · Corso Vittorio Emanuele II 83, 46100 Mantova · P.IVA 01502820200</span>
+<span>Privacy · Cookie · Note legali · Area documenti</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"fondo":{"editor":"enum","options":["Bianco","Pietra chiara","Nebbia"],"default":"Bianco"},"$preview":{"width":1440,"height":5600}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sel: 1, mx: 1010, my: 380 }; }
+  renderVals() {
+    const fondi = { 'Bianco':['#FFFFFF','#F3F2EF'], 'Pietra chiara':['#F3F2EF','#E8E6E1'], 'Nebbia':['#EEEFF0','#E3E4E6'] };
+    const f = fondi[this.props.fondo ?? 'Bianco'] || fondi['Bianco'];
+    let seed = 7; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    const num = () => { const v = Math.floor(rnd() * 98000) + 120; return v.toLocaleString('it-IT') + ',' + String(Math.floor(rnd() * 100)).padStart(2, '0'); };
+    const caos = [];
+    for (let i = 0; i < 64; i++) {
+      const size = 14 + Math.floor(rnd() * 30);
+      caos.push({ v: num(), s: 'position:absolute;left:' + (rnd() * 98).toFixed(1) + '%;top:' + (rnd() * 96).toFixed(1) + '%;font-size:' + size + 'px;color:' + (rnd() > 0.85 ? '#5A1A1E' : '#2E2E31') + ';transform:rotate(' + ((rnd() - 0.5) * 40).toFixed(1) + 'deg);white-space:nowrap' });
+    }
+    const righe = [];
+    for (let i = 0; i < 17; i++) {
+      const tot = i % 6 === 5;
+      righe.push({ n: tot ? 'TOT.' : String(i + 1).padStart(3, '0'), a: num(), b: num(), c: num(),
+        s: 'display:grid;grid-template-columns:80px repeat(3,minmax(0,1fr));gap:24px;height:44px;align-items:center;font-size:20px;' + (tot ? 'color:#FFFFFF;border-bottom:5px double #E30112;font-weight:500' : 'color:#E4E2DD;border-bottom:1px solid #3A3A3D') });
+    }
+    const { mx, my } = this.state;
+    const voci = [
+      { n:'01', area:'Fisco e contabilità', dare:'La contabilità di ogni giorno', avere:'Registri, bilanci e dichiarazioni in ordine, a ogni scadenza.', dett:'Contabilità in ogni regime fiscale, bilanci d’esercizio e infrannuali, dichiarazioni (redditi, IRAP, IVA, tributi locali), F24 telematici.' },
+      { n:'02', area:'Crisi d’impresa', dare:'Un’impresa in difficoltà', avere:'Un percorso per uscirne, dentro o fuori dal tribunale.', dett:'Composizione negoziata, piani attestati di risanamento, accordi di ristrutturazione dei debiti, concordato preventivo, procedure di sovraindebitamento.' },
+      { n:'03', area:'Consulenza aziendale', dare:'Un progetto o un’operazione da valutare', avere:'Numeri chiari prima di decidere.', dett:'Business plan e budget, controllo di gestione, valutazione degli investimenti anche per le startup, fusioni, scissioni e trasformazioni.' },
+      { n:'04', area:'Banche e finanza', dare:'Un rapporto con la banca da rivedere', avere:'Condizioni verificate e operazioni seguite da vicino.', dett:'Analisi delle condizioni applicate e dei prodotti offerti, finanziamenti, mutui, leasing e leaseback.' }
+    ];
+    const sel = this.state.sel;
+    return {
+      fondo: f[0], fondoAlt: f[1], caos, righe,
+      muovi: (e) => { const r = e.currentTarget.getBoundingClientRect(); const k = r.width / (e.currentTarget.offsetWidth || r.width); this.setState({ mx: (e.clientX - r.left) / k, my: (e.clientY - r.top) / k }); },
+      lente: 'position:absolute;inset:0;background:#1E1E20;clip-path:circle(190px at ' + mx + 'px ' + my + 'px)',
+      anello: 'position:absolute;left:' + (mx - 190) + 'px;top:' + (my - 190) + 'px;width:380px;height:380px;border-radius:50%;border:2px solid #E30112;box-sizing:border-box;pointer-events:none',
+      voci: voci.map((v, i) => ({ ...v,
+        pick: () => this.setState({ sel: i }),
+        stile: 'all:unset;cursor:pointer;display:flex;align-items:baseline;gap:14px;min-height:52px;padding:10px 0;border-bottom:1px solid #E4E2DD;font-family:Familjen Grotesk,system-ui,sans-serif;font-size:27px;font-weight:600;letter-spacing:-0.01em;line-height:1.2;' + (i === sel ? 'color:#1B1B1D;box-shadow:inset 0 -3px 0 #E30112' : 'color:#8A8782')
+      })),
+      attiva: voci[sel],
+      titoli: [
+        { a:'Dottore commercialista', b:'Ordine di Mantova n. 278/A' },
+        { a:'Revisore legale', b:'Registro n. 791189' },
+        { a:'Consulente tecnico del giudice', b:'Tribunale di Mantova' },
+        { a:'Curatore e commissario giudiziale', b:'Tribunale di Mantova' },
+        { a:'Conciliatore camerale', b:'CCIAA di Mantova' }
+      ],
+      indice: [
+        { n:'01', t:'Fisco e contabilità', d:'Contabilità, bilanci, dichiarazioni; pratiche presso Registro Imprese, Agenzia delle Entrate (anche catasto e pubblicità immobiliare), INPS ed enti locali.' },
+        { n:'02', t:'Crisi d’impresa e risanamento', d:'Strumenti del Codice della crisi, piani di risanamento, operazioni straordinarie di riorganizzazione.' },
+        { n:'03', t:'Consulenza aziendale e societaria', d:'Business plan, budget, costituzione di società, statuti, cessioni d’azienda o di ramo d’azienda.' },
+        { n:'04', t:'Banche e finanza', d:'Condizioni bancarie, prodotti finanziari, finanziamenti, mutui, leasing e leaseback.' },
+        { n:'05', t:'Perizie e contenzioso tributario', d:'Valutazioni patrimoniali, consulenze tecniche di parte, assistenza davanti alle Corti di giustizia tributaria.' }
+      ],
+      fasi: [
+        { n:'01', t:'Prevenzione', d:'Assetti adeguati e lettura tempestiva dei segnali di crisi.' },
+        { n:'02', t:'Composizione negoziata', d:'Trattative con banche e creditori, con l’esperto nominato dalla Camera di Commercio.' },
+        { n:'03', t:'Piani e accordi', d:'Piani attestati di risanamento, accordi di ristrutturazione, concordato preventivo.' },
+        { n:'04', t:'Sovraindebitamento', d:'Ristrutturazione dei debiti del consumatore, concordato minore, liquidazione controllata.' }
+      ],
+      persone: [
+        { nome:'Dott. Luca Carra', ruolo:'Titolare · Dottore commercialista', mail:'luca@carradotcom.it' },
+        { nome:'Rag. Simonetta Brugnara', ruolo:'Contabile amministrativa', mail:'simonetta@carradotcom.it' },
+        { nome:'Rag. Claudia Roncaia', ruolo:'Contabile amministrativa', mail:'claudia@carradotcom.it' },
+        { nome:'Ing. Renzo Gabriel Bonizzi', ruolo:'Consulenza informatica', mail:'' },
+        { nome:'Dott.ssa Arianna Carra', ruolo:'Segreteria e comunicazione', mail:'info@carradotcom.it' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
