@@ -1,6 +1,6 @@
 # Studio Carra – Scheda della homepage (passo 4)
 
-**Data:** 04/12/2026 · **Versione:** rev. 4 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
+**Data:** 04/12/2026 · **Versione:** rev. 5 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
 **Tela:** https://claude.ai/artifact/REFcJSVpnvHRvpTr34jVvv – riquadri «Homepage · desktop (rev. 3)», «Homepage · mobile (rev. 3)» e «Set di icone». Copia in `progetto/concept/`.
 
 ## Sistema
@@ -13,8 +13,8 @@
 ## Sezioni
 | # | Sezione | Fondo | Contenuto | Interazione / movimento |
 |---|---|---|---|---|
-| 1 | **Hero «Il riflesso»** (rev. 4: niente più dare/avere nella hero) | foto a tutto schermo (3:2) | Foto notturna di Mantova dal lago. «NUMERI IN ORDINE.» poggia sulla linea dell'acqua, sopra la città; sotto, nell'acqua, il suo riflesso è «*decisioni chiare.*» in corsivo rosa che ondeggia come la superficie del lago. Una sottile linea rossa luminosa segna l'orizzonte. In basso frase («I numeri tenuti in ordine si riflettono in decisioni chiare»), 2 pulsanti, credito foto. | Il corsivo è distorto da un filtro SVG di increspatura animato in continuo (lento, 10 s). All'apertura la prima riga sale dalla linea dell'acqua e il riflesso compare subito dopo; zoom lentissimo della foto; con lo scroll il riflesso si allunga e svanisce. Con `prefers-reduced-motion` l'increspatura è ferma. |
-| 1b | **Tavole di Mantova** | bianco | 3 foto (TAV. I–III; TAV. IV nella crisi d'impresa, TAV. V nei contatti) in altezza decrescente con didascalia numerata (TAV. I–III): Piazza Sordello, Palazzo Ducale, Sant'Andrea | Le foto entrano con una maschera dal basso e cambiano leggermente scala allo scroll. |
+| 1 | **Hero «Sant'Andrea»** (rev. 5) | cielo antracite caldo che sfuma nel colore del mattone | La foto di Sant'Andrea scontornata (cielo tolto): la cupola di Juvarra e le absidi in mattoni salgono dal basso. Il titolo enorme «NUMERI / IN ORDINE.» è dietro la cupola: la lanterna attraversa le lettere; «*decisioni chiare.*» in corsivo rosa a destra nel cielo. In basso, sopra il mattone sfumato: frase, 2 pulsanti, credito foto, doppia riga rossa. | All'apertura le parole salgono dietro la cupola; la foto e il testo si muovono con lo scroll a velocità diverse (parallasse: la cupola più lenta, le parole più veloci), così la lanterna «scorre» tra le lettere. Con `prefers-reduced-motion` tutto fermo. |
+| 1b | **Tavole di Mantova** | bianco | 3 foto (TAV. I–III, dove TAV. III è ora Mantova dal lago di notte; TAV. IV nella crisi d'impresa, TAV. V nei contatti) in altezza decrescente con didascalia numerata (TAV. I–III): Piazza Sordello, Palazzo Ducale, Sant'Andrea | Le foto entrano con una maschera dal basso e cambiano leggermente scala allo scroll. |
 | 2 | **Dare e avere** | bianco | Registro con 4 voci (contabilità, crisi, consulenza, banca) → risposta dello studio | Clic sulla voce: la colonna «avere» cambia con dissolvenza; le righe del registro si tracciano entrando nella pagina. |
 | 3 | **Lo studio** | #F3F2EF | «1989.» grande, frase, testo, titoli del Dott. Carra come righe di registro | Contatore 1950 → 1989 all'ingresso; righe che compaiono una dopo l'altra. |
 | 4 | **Indice dei servizi** | bianco | 5 voci numerate con descrizione e freccia → pagine interne | Al passaggio del mouse la riga si sottolinea in rosso e la freccia avanza. |
@@ -45,3 +45,7 @@
 ## Rev. 4 (04/12/2026)
 - Hero: tolto il concetto dare/avere (richiesta di Claudio), sostituito da «Il riflesso».
 - Inserite le 5 foto fornite da Claudio (`asset/foto/`), crediti in `asset/foto/CREDITI.md`.
+
+## Rev. 5 (04/12/2026)
+- Hero «Il riflesso» non approvata: nuova hero con la foto di Sant'Andrea scontornata e il titolo dietro la cupola.
+- Corretto un errore della rev. 4: la TAV. III (Sant'Andrea) non mostrava la foto. Ora Sant'Andrea è nella hero e la TAV. III è Mantova dal lago di notte.
