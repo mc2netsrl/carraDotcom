@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Homepage mobile rev. 3 – Studio Carra</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B1B1D}
+.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+.mono{font-family:'IBM Plex Mono',monospace}
+.ph{background:repeating-linear-gradient(135deg,#E9E7E3 0 1px,#F3F2EF 1px 12px)}
+</style>
+</helmet>
+<div style="width:390px;font-family:'Familjen Grotesk',system-ui,sans-serif;color:#1B1B1D;background:#FFFFFF">
+
+<section style="position:relative;overflow:hidden;height:780px;background:#0B0B0C;color:#FFFFFF">
+<img src="/_blob/f5e30ae7ebcd468b15558b289b21fdba" alt="Mantova di notte vista dal lago, con il centro storico riflesso nell'acqua" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,0.6) 0%,rgba(11,11,12,0) 35%,rgba(11,11,12,0) 52%,rgba(11,11,12,0.9) 100%)"></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:57%;bottom:0;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,0.09) 0 1px,transparent 1px 30px)"></div>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:57%;border-top:5px double #E30112"></div>
+<header style="position:relative;padding:18px 20px;display:flex;justify-content:space-between;align-items:center">
+<img src="/_blob/e0aaf978e12e8cc7e17bdc6c07e60b8c" alt="Studio Carra – Dottore Commercialista" style="height:32px;width:auto;display:block">
+<button aria-label="Apri il menu" style="width:44px;height:44px;background:transparent;border:1.5px solid #FFFFFF;display:flex;align-items:center;justify-content:center;padding:0"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="#FFFFFF" stroke-width="2"></path></svg></button>
+</header>
+<div style="position:relative;padding:28px 20px 0">
+<p class="mono" style="margin:0 0 14px;font-size:12px;color:#E4E2DD">COMMERCIALISTI A MANTOVA · DAL 1989</p>
+<h1 style="margin:0;font-size:58px;line-height:0.9;font-weight:700;letter-spacing:-0.04em">NUMERI<br>IN ORDINE.<br><span class="it" style="font-size:50px;color:#F2B8BC">decisioni</span> CHIARE.</h1>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;padding:0 20px 24px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:17px;line-height:1.5;color:#F4F3F0">Contabilità, fisco e consulenza alle imprese. E un piano quando i conti si complicano.</p>
+<a href="#" style="background:#FFFFFF;color:#141415;text-decoration:none;padding:15px 20px;font-size:16px;font-weight:600;text-align:center">Fissa un appuntamento</a>
+<span class="mono" style="font-size:11px;color:#B9B6B0">Foto: Mantova dal lago, Unsplash</span>
+</div>
+</section>
+
+<section style="padding:56px 20px">
+<h2 style="margin:0 0 20px;font-size:44px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">DARE <span class="it" style="font-size:38px">e</span> AVERE</h2>
+<div style="border:1px solid #D9D7D2">
+<sc-for list="{{voci}}" as="v" hint-placeholder-count="4">
+<div style="{{v.s}}"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke-width="1.5" stroke-linecap="square" aria-hidden="true" style="flex:none"><path d="{{v.ik}}" stroke="currentColor"></path><path d="{{v.ir}}" stroke="#E30112"></path></svg><span>{{v.dare}}</span></div>
+</sc-for>
+<div style="border-top:5px double #E30112;padding:18px 16px 20px;background:#FAFAF8;display:flex;flex-direction:column;gap:10px">
+<span class="mono" style="font-size:12px;color:#C10E1A">AVERE · Crisi d'impresa</span>
+<span style="font-size:25px;font-weight:600;line-height:1.12">Un percorso per uscirne, dentro o fuori dal tribunale.</span>
+</div>
+</div>
+</section>
+
+<section style="padding:0 20px 56px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;align-items:end">
+<figure style="margin:0"><div class="ph" style="height:300px;display:flex;align-items:flex-end"><span class="mono" style="font-size:11px;color:#5E5C58;padding:12px;line-height:1.4">FOTO DA INSERIRE<br>Piazza Sordello</span></div><figcaption class="mono" style="font-size:11px;color:#C10E1A;padding-top:8px;border-top:1px solid #1B1B1D;margin-top:8px">TAV. I</figcaption></figure>
+<figure style="margin:0"><div class="ph" style="height:200px;display:flex;align-items:flex-end"><span class="mono" style="font-size:11px;color:#5E5C58;padding:12px;line-height:1.4">FOTO DA INSERIRE<br>Sant'Andrea</span></div><figcaption class="mono" style="font-size:11px;color:#C10E1A;padding-top:8px;border-top:1px solid #1B1B1D;margin-top:8px">TAV. III</figcaption></figure>
+</section>
+
+<section style="background:#F3F2EF;padding:56px 20px">
+<p class="mono" style="margin:0;font-size:12px;color:#5E5C58">LO STUDIO</p>
+<p style="margin:4px 0 0;font-size:112px;line-height:0.85;font-weight:700;letter-spacing:-0.05em">1989<span style="color:#E30112">.</span></p>
+<p style="margin:14px 0 20px;font-size:24px;line-height:1.2;font-weight:600">Da allora, <span class="it" style="font-size:27px">a Mantova,</span> accanto alle imprese.</p>
+<sc-for list="{{valori}}" as="w" hint-placeholder-count="3">
+<div style="display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #CFCCC6;font-size:17px;font-weight:600"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="{{w.ik}}" stroke="#1B1B1D"></path><path d="{{w.ir}}" stroke="#E30112"></path></svg>{{w.t}}</div>
+</sc-for>
+</section>
+
+<section style="padding:56px 20px">
+<h2 style="margin:0 0 20px;font-size:44px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">INDICE <span class="it" style="font-size:38px">dei</span> SERVIZI</h2>
+<sc-for list="{{indice}}" as="s" hint-placeholder-count="5">
+<a href="#" style="display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid #1B1B1D;text-decoration:none;min-height:44px"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke-width="1.5" stroke-linecap="square" aria-hidden="true" style="flex:none"><path d="{{s.ik}}" stroke="#1B1B1D"></path><path d="{{s.ir}}" stroke="#E30112"></path></svg><span style="font-size:23px;font-weight:600;line-height:1.08;flex:1">{{s.t}}</span><span style="color:#C10E1A;font-size:20px">→</span></a>
+</sc-for>
+<div style="border-top:5px double #E30112"></div>
+</section>
+
+<section style="background:#141415;color:#F4F3F0;padding:56px 20px">
+<h2 style="margin:0;font-size:44px;line-height:0.95;font-weight:700;letter-spacing:-0.03em">CRISI D'IMPRESA<br><span class="it" style="font-size:36px;color:#F2B8BC">prima si parla,</span><br>POI SI AGISCE.</h2>
+<div style="margin-top:32px;display:flex;flex-direction:column;gap:22px;border-left:3px solid #E30112;margin-left:22px;padding-left:0">
+<sc-for list="{{fasi}}" as="f" hint-placeholder-count="4">
+<div style="display:flex;gap:14px;align-items:flex-start;margin-left:-24px"><span style="width:44px;height:44px;flex:none;border-radius:50%;background:#141415;border:3px solid #E30112;box-sizing:border-box;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><path d="{{f.ik}}" stroke="#F4F3F0"></path><path d="{{f.ir}}" stroke="#FF4D5A"></path></svg></span><span style="display:flex;flex-direction:column;gap:4px"><span style="font-size:21px;font-weight:600">{{f.t}}</span><span style="font-size:15px;line-height:1.5;color:#D6D3CD">{{f.d}}</span></span></div>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#F3F2EF;padding:56px 20px;display:flex;flex-direction:column;gap:16px">
+<p class="mono" style="margin:0;font-size:12px;color:#5E5C58">CONTATTI</p>
+<p style="margin:0;font-size:32px;line-height:1;font-weight:700;letter-spacing:-0.02em">CORSO VITTORIO EMANUELE II, 83 <span class="it" style="font-size:28px">–</span> MANTOVA</p>
+<sc-for list="{{recapiti}}" as="c" hint-placeholder-count="4">
+<div style="display:flex;gap:12px;align-items:center;font-size:15px"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke-width="1.5" stroke-linecap="square" aria-hidden="true" style="flex:none"><path d="{{c.ik}}" stroke="#1B1B1D"></path><path d="{{c.ir}}" stroke="#E30112"></path></svg>{{c.t}}</div>
+</sc-for>
+<a href="#" style="background:#C10E1A;color:#FFFFFF;text-decoration:none;padding:15px 20px;font-size:16px;font-weight:600;text-align:center">Chiama 0376 326293</a>
+<a href="#" style="border:1.5px solid #1B1B1D;text-decoration:none;padding:14px 20px;font-size:16px;font-weight:600;text-align:center">Scrivici un messaggio</a>
+</section>
+
+<footer style="background:#141415;color:#D6D3CD;font-size:13px;line-height:1.7">
+<div style="border-top:5px double #E30112"></div>
+<div style="padding:28px 20px;display:flex;flex-direction:column;gap:12px">
+<img src="/_blob/e0aaf978e12e8cc7e17bdc6c07e60b8c" alt="Studio Carra" style="height:28px;width:auto;align-self:flex-start">
+<span>Corso Vittorio Emanuele II 83, 46100 Mantova · P.IVA 01502820200</span>
+<span>Area documenti · Privacy · Cookie · Note legali</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":4050}}'>
+const I = {
+  contabilita:{k:'M5 3.5h11a2 2 0 0 1 2 2v15H7a2 2 0 0 1-2-2zM5 18.5a2 2 0 0 1 2-2h11M9 7.5h5M9 10.5h5',r:'M9 13.3h5M9 15h5'},
+  crisi:{k:'M3 18l4-5 3 3 3-5',r:'M13 11h8M18 8l3 3-3 3'},
+  consulenza:{k:'M3 20h18M6 20v-5M10 20v-8M14 20v-5',r:'M18 20V6M16 8l2-2 2 2'},
+  banca:{k:'M3 9.5L12 4l9 5.5M5 10v6.5M9.5 10v6.5M14.5 10v6.5M19 10v6.5',r:'M3 18.8h18M3 20.8h18'},
+  perizie:{k:'M12 4v15M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z',r:'M8 20.5h8'},
+  persone:{k:'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6',r:'M16 4.5a3.5 3.5 0 0 1 0 6.5M17.5 14.3c2 .8 3.5 2.9 3.5 5.7'},
+  telefono:{k:'M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z',r:'M15 3.5a5.5 5.5 0 0 1 5.5 5.5'},
+  email:{k:'M3 5.5h18v12H3zM3 5.5l9 7 9-7',r:'M3 20.3h18'},
+  pec:{k:'M3 5.5h18v10H3zM3 5.5l9 7 9-7',r:'M18.5 18.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM14.5 20.5L14 23M17.5 20.5l.5 2.5'},
+  posizione:{k:'M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z',r:'M12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'},
+  parcheggio:{k:'M4 4h16v16H4z',r:'M10 17V7h3a3 3 0 0 1 0 6h-3'},
+  treno:{k:'M7 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM5 10h14M8 21l2-4M16 21l-2-4',r:'M8.5 13.5h1M14.5 13.5h1'},
+  auto:{k:'M3 16v-4l2.5-5h13l2.5 5v4zM3 16v2.5M21 16v2.5M3 12h18',r:'M6.5 14h1.5M16 14h1.5'},
+  calendario:{k:'M4 5.5h16v15H4zM4 10h16M8 3v5M16 3v5',r:'M9 15.5l2 2 4-4'},
+  riservata:{k:'M6 3h8l4 4v14H6zM14 3v4h4',r:'M10 15.5v-2a2 2 0 0 1 4 0v2M9 15.5h6v3.5H9z'},
+  prevenzione:{k:'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z',r:'M12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'},
+  negoziazione:{k:'M3 7h8M8 4l3 3-3 3M21 17h-8M16 14l-3 3 3 3',r:'M12 2.5v19'},
+  accordi:{k:'M6 3h12v18H6zM9 7h6M9 10h6',r:'M9 15l2 2 4-4'},
+  sovraindebitamento:{k:'M4 11l8-7 8 7M6 9.5V20h12V9.5',r:'M10 20v-5h4v5'},
+  aggiornamento:{k:'M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4',r:'M12 8v4l3 2'},
+  freccia:{k:'M4 12h15M14 7l5 5-5 5',r:''}
+};
+class Component extends DCLogic {
+  renderVals() {
+    const ico = (n) => ({ ik: I[n].k, ir: I[n].r });
+    const dare = [['contabilita','La contabilità di ogni giorno'],['crisi','Un’impresa in difficoltà'],['consulenza','Un progetto da valutare'],['banca','Un rapporto con la banca da rivedere']];
+    return {
+      voci: dare.map(([n, d], i) => ({ ...ico(n), dare: d, s: 'display:flex;gap:12px;align-items:center;min-height:44px;padding:12px 16px;border-bottom:1px solid #E4E2DD;font-size:19px;font-weight:600;' + (i === 1 ? 'color:#1B1B1D;box-shadow:inset 0 -3px 0 #E30112' : 'color:#8A8782') })),
+      valori: [ { ...ico('aggiornamento'), t:'Aggiornamento continuo' }, { ...ico('calendario'), t:'Disponibilità costante' }, { ...ico('crisi'), t:'Soluzioni concrete' } ],
+      indice: [ { ...ico('contabilita'), t:'Fisco e contabilità' }, { ...ico('crisi'), t:'Crisi d’impresa e risanamento' }, { ...ico('consulenza'), t:'Consulenza aziendale e societaria' }, { ...ico('banca'), t:'Banche e finanza' }, { ...ico('perizie'), t:'Perizie e contenzioso tributario' } ],
+      fasi: [
+        { ...ico('prevenzione'), t:'Prevenzione', d:'Lettura tempestiva dei segnali di crisi.' },
+        { ...ico('negoziazione'), t:'Composizione negoziata', d:'Trattative con banche e creditori.' },
+        { ...ico('accordi'), t:'Piani e accordi', d:'Piani attestati, accordi di ristrutturazione, concordato preventivo.' },
+        { ...ico('sovraindebitamento'), t:'Sovraindebitamento', d:'Concordato minore, liquidazione controllata, debiti del consumatore.' }
+      ],
+      recapiti: [ { ...ico('telefono'), t:'0376 326293' }, { ...ico('email'), t:'info@carradotcom.it' }, { ...ico('parcheggio'), t:'Parcheggi a meno di 50 m' }, { ...ico('posizione'), t:'A 300 m dal Teatro Sociale' } ]
+    };
+  }
+}
+</script>
+</body>
+</html>

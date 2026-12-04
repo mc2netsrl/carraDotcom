@@ -1,7 +1,7 @@
 # Studio Carra – Scheda della homepage (passo 4)
 
-**Data:** 04/12/2026 · **Versione:** rev. 2 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
-**Tela:** https://claude.ai/artifact/REFcJSVpnvHRvpTr34jVvv – riquadri «Homepage · desktop (rev. 2)» e «Homepage · mobile (rev. 2)». Copia in `progetto/concept/`.
+**Data:** 04/12/2026 · **Versione:** rev. 3 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
+**Tela:** https://claude.ai/artifact/REFcJSVpnvHRvpTr34jVvv – riquadri «Homepage · desktop (rev. 3)», «Homepage · mobile (rev. 3)» e «Set di icone». Copia in `progetto/concept/`.
 
 ## Sistema
 - **Font** (Google Fonts, licenza OFL, da servire dal sito per il GDPR): Familjen Grotesk 400–700 · Instrument Serif corsivo · IBM Plex Mono 400–500 (solo numeri ed etichette, mai sotto 12 px).
@@ -13,7 +13,8 @@
 ## Sezioni
 | # | Sezione | Fondo | Contenuto | Interazione / movimento |
 |---|---|---|---|---|
-| 1 | **Hero «Il registro sotto la lente»** | antracite, 900 px (100vh) | Logo, menu, «COMMERCIALISTI A MANTOVA · DAL 1989», H1 «NUMERI IN ORDINE. *decisioni* CHIARE.», frase, 2 pulsanti, doppia riga rossa «SALDO» | Sullo sfondo una nuvola di cifre sparse e inclinate (il disordine). Una **lente circolare con bordo rosso** segue il mouse: dentro, le stesse cifre diventano un registro ordinato con totali chiusi dalla doppia riga rossa. All'apertura la riga «saldo» si disegna da sinistra a destra e le cifre entrano sfumando. |
+| 1 | **Hero «Mantova a bilancio»** (rev. 3, sostituisce la lente) | foto a tutto schermo (3:2) | Foto notturna di Mantova dal lago; sul cielo l'H1 «NUMERI IN ORDINE. *decisioni* CHIARE.»; sulla linea dell'acqua la doppia riga rossa del saldo; sul riflesso le righe e le colonne DARE / AVERE del registro; in basso frase, 2 pulsanti, credito foto | Zoom lentissimo della foto; la riga rossa si disegna lungo l'orizzonte; le righe del registro compaiono sull'acqua una alla volta; leggera parallasse tra foto e registro al movimento del mouse/scroll. |
+| 1b | **Tavole di Mantova** | bianco | 3 foto in altezza decrescente con didascalia numerata (TAV. I–III): Piazza Sordello, Palazzo Ducale, Sant'Andrea | Le foto entrano con una maschera dal basso e cambiano leggermente scala allo scroll. |
 | 2 | **Dare e avere** | bianco | Registro con 4 voci (contabilità, crisi, consulenza, banca) → risposta dello studio | Clic sulla voce: la colonna «avere» cambia con dissolvenza; le righe del registro si tracciano entrando nella pagina. |
 | 3 | **Lo studio** | #F3F2EF | «1989.» grande, frase, testo, titoli del Dott. Carra come righe di registro | Contatore 1950 → 1989 all'ingresso; righe che compaiono una dopo l'altra. |
 | 4 | **Indice dei servizi** | bianco | 5 voci numerate con descrizione e freccia → pagine interne | Al passaggio del mouse la riga si sottolinea in rosso e la freccia avanza. |
@@ -35,3 +36,8 @@
 ## Note
 - Le cifre dell'hero sono decorative e generate a caso: non rappresentano dati dello studio.
 - Testi in bozza; i riferimenti normativi aggiornati sono elencati in `progetto/direzioni-creative.md`.
+
+## Rev. 3 (04/12/2026)
+- Richieste di Claudio: hero più d'impatto ma senza la lente; più immagini; set di icone personalizzato.
+- **Icone:** 21 icone su griglia 24 px, tratto 1,5 px, angoli vivi; il dettaglio rosso è la parte «che chiude il conto». File SVG in `asset/icone/`. Usate in: dare/avere, valori dello studio, indice dei servizi, fasi della crisi, recapiti e come arrivare, pulsante appuntamento, area documenti.
+- **Foto:** provenienza e licenze in `asset/foto/CREDITI.md`. Solo la foto della hero è già inserita; le altre 5 sono indicate con il link alla pagina Unsplash.
