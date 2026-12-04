@@ -1,6 +1,6 @@
 # Studio Carra – Scheda della homepage (passo 4)
 
-**Data:** 04/12/2026 · **Versione:** rev. 3 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
+**Data:** 04/12/2026 · **Versione:** rev. 4 (A+C «Il registro») · **Stato:** in attesa di approvazione di Claudio. Il codice parte solo dopo l'approvazione.
 **Tela:** https://claude.ai/artifact/REFcJSVpnvHRvpTr34jVvv – riquadri «Homepage · desktop (rev. 3)», «Homepage · mobile (rev. 3)» e «Set di icone». Copia in `progetto/concept/`.
 
 ## Sistema
@@ -13,8 +13,8 @@
 ## Sezioni
 | # | Sezione | Fondo | Contenuto | Interazione / movimento |
 |---|---|---|---|---|
-| 1 | **Hero «Mantova a bilancio»** (rev. 3, sostituisce la lente) | foto a tutto schermo (3:2) | Foto notturna di Mantova dal lago; sul cielo l'H1 «NUMERI IN ORDINE. *decisioni* CHIARE.»; sulla linea dell'acqua la doppia riga rossa del saldo; sul riflesso le righe e le colonne DARE / AVERE del registro; in basso frase, 2 pulsanti, credito foto | Zoom lentissimo della foto; la riga rossa si disegna lungo l'orizzonte; le righe del registro compaiono sull'acqua una alla volta; leggera parallasse tra foto e registro al movimento del mouse/scroll. |
-| 1b | **Tavole di Mantova** | bianco | 3 foto in altezza decrescente con didascalia numerata (TAV. I–III): Piazza Sordello, Palazzo Ducale, Sant'Andrea | Le foto entrano con una maschera dal basso e cambiano leggermente scala allo scroll. |
+| 1 | **Hero «Il riflesso»** (rev. 4: niente più dare/avere nella hero) | foto a tutto schermo (3:2) | Foto notturna di Mantova dal lago. «NUMERI IN ORDINE.» poggia sulla linea dell'acqua, sopra la città; sotto, nell'acqua, il suo riflesso è «*decisioni chiare.*» in corsivo rosa che ondeggia come la superficie del lago. Una sottile linea rossa luminosa segna l'orizzonte. In basso frase («I numeri tenuti in ordine si riflettono in decisioni chiare»), 2 pulsanti, credito foto. | Il corsivo è distorto da un filtro SVG di increspatura animato in continuo (lento, 10 s). All'apertura la prima riga sale dalla linea dell'acqua e il riflesso compare subito dopo; zoom lentissimo della foto; con lo scroll il riflesso si allunga e svanisce. Con `prefers-reduced-motion` l'increspatura è ferma. |
+| 1b | **Tavole di Mantova** | bianco | 3 foto (TAV. I–III; TAV. IV nella crisi d'impresa, TAV. V nei contatti) in altezza decrescente con didascalia numerata (TAV. I–III): Piazza Sordello, Palazzo Ducale, Sant'Andrea | Le foto entrano con una maschera dal basso e cambiano leggermente scala allo scroll. |
 | 2 | **Dare e avere** | bianco | Registro con 4 voci (contabilità, crisi, consulenza, banca) → risposta dello studio | Clic sulla voce: la colonna «avere» cambia con dissolvenza; le righe del registro si tracciano entrando nella pagina. |
 | 3 | **Lo studio** | #F3F2EF | «1989.» grande, frase, testo, titoli del Dott. Carra come righe di registro | Contatore 1950 → 1989 all'ingresso; righe che compaiono una dopo l'altra. |
 | 4 | **Indice dei servizi** | bianco | 5 voci numerate con descrizione e freccia → pagine interne | Al passaggio del mouse la riga si sottolinea in rosso e la freccia avanza. |
@@ -41,3 +41,7 @@
 - Richieste di Claudio: hero più d'impatto ma senza la lente; più immagini; set di icone personalizzato.
 - **Icone:** 21 icone su griglia 24 px, tratto 1,5 px, angoli vivi; il dettaglio rosso è la parte «che chiude il conto». File SVG in `asset/icone/`. Usate in: dare/avere, valori dello studio, indice dei servizi, fasi della crisi, recapiti e come arrivare, pulsante appuntamento, area documenti.
 - **Foto:** provenienza e licenze in `asset/foto/CREDITI.md`. Solo la foto della hero è già inserita; le altre 5 sono indicate con il link alla pagina Unsplash.
+
+## Rev. 4 (04/12/2026)
+- Hero: tolto il concetto dare/avere (richiesta di Claudio), sostituito da «Il riflesso».
+- Inserite le 5 foto fornite da Claudio (`asset/foto/`), crediti in `asset/foto/CREDITI.md`.
