@@ -12,4 +12,4 @@ Progetto MC2net per il nuovo sito dello **Studio Carra – Dottore Commercialist
 - `sito/` – prototipo (dopo l'approvazione della homepage)
 
 ## Stato
-Passo 1 (analisi e ricerca) fatto · Passo 2 fatto (scelta A+C) · Passo 4 (homepage desktop e mobile) in attesa di approvazione.
+Passo 1 (analisi e ricerca) fatto · Passo 4 approvato (homepage rev. 5) · Passo 5 prototipo in `sito/`.
